@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelix - Discover the World</title>
+    <link rel="stylesheet" href="index2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo-container">
+            <div class="logo">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>TRAVELIX</span>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#about-us">ABOUT US</a></li>
+                <li><a href="#offers">OFFERS</a></li>
+                <li><a href="#news">NEWS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div class="search-icon">
+            <i class="fas fa-search"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>DISCOVER</h1>
+            <h2>the world</h2>
+            <a href="#destinations" class="explore-btn">EXPLORE NOW <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Travel Options Section -->
+    <section class="travel-options">
+        <div class="options-container">
+            <div class="option active">
+                <i class="fas fa-hotel"></i>
+                <span>HOTELS</span>
+            </div>
+            <div class="option">
+                <i class="fas fa-car"></i>
+                <span>CAR RENTALS</span>
+            </div>
+            <div class="option">
+                <i class="fas fa-plane"></i>
+                <span>FLIGHTS</span>
+            </div>
+            <div class="option">
+                <i class="fas fa-route"></i>
+                <span>TRIPS</span>
+            </div>
+            <div class="option">
+                <i class="fas fa-ship"></i>
+                <span>CRUISES</span>
+            </div>
+            <div class="option">
+                <i class="fas fa-hiking"></i>
+                <span>ACTIVITIES</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Form Section -->
+    <section class="search-form">
+        <div class="form-container">
+            <div class="form-group">
+                <label for="destination">DESTINATION</label>
+                <input type="text" id="destination" placeholder="Where are you going?">
+            </div>
+            <div class="form-group">
+                <label for="check-in">CHECK IN</label>
+                <input type="date" id="check-in">
+            </div>
+            <div class="form-group">
+                <label for="check-out">CHECK OUT</label>
+                <input type="date" id="check-out">
+            </div>
+            <div class="form-group">
+                <label for="adults">ADULTS</label>
+                <select id="adults">
+                    <option value="1">01</option>
+                    <option value="2">02</option>
+                    <option value="3">03</option>
+                    <option value="4">04</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="children">CHILDREN</label>
+                <select id="children">
+                    <option value="0">0</option>
+                    <option value="1">01</option>
+                    <option value="2">02</option>
+                    <option value="3">03</option>
+                </select>
+            </div>
+            <button class="search-btn">SEARCH <i class="fas fa-search"></i></button>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about-us" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Travelix</h2>
+                <p>Discover the story behind our passion for travel</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="/api/placeholder/600/400" alt="About Travelix">
+                </div>
+                <div class="about-text">
+                    <h3>Our Journey</h3>
+                    <p>Founded in 2010, Travelix has been at the forefront of providing exceptional travel experiences to adventurers around the globe. Our mission is to make travel accessible, enjoyable, and memorable for everyone.</p>
+                    <p>With a team of passionate travel enthusiasts, we curate the best destinations, accommodations, and activities to ensure every journey with us is nothing short of spectacular.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">15,000+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">120+</span>
+                            <span class="stat-label">Countries Covered</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Tour Packages</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section id="offers" class="offers">
+        <div class="container">
+            <div class="section-title">
+                <h2>Special Offers</h2>
+                <p>Discover our best deals and exclusive packages</p>
+            </div>
+            <div class="offer-cards">
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="/api/placeholder/350/200" alt="Santorini">
+                        <div class="offer-tag">25% OFF</div>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Santorini, Greece</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5/5)</span>
+                        </div>
+                        <p>Experience the breathtaking views of white-washed buildings against the blue Aegean Sea.</p>
+                        <div class="offer-price">
+                            <span class="old-price">$1,200</span>
+                            <span class="new-price">$900</span>
+                            <span class="duration">/ 5 nights</span>
+                        </div>
+                        <a href="#" class="book-now-btn">BOOK NOW</a>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="/api/placeholder/350/200" alt="Bali">
+                        <div class="offer-tag">30% OFF</div>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Bali, Indonesia</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5/5)</span>
+                        </div>
+                        <p>Immerse yourself in the lush landscapes, vibrant culture, and serene beaches.</p>
+                        <div class="offer-price">
+                            <span class="old-price">$1,500</span>
+                            <span class="new-price">$1,050</span>
+                            <span class="duration">/ 7 nights</span>
+                        </div>
+                        <a href="#" class="book-now-btn">BOOK NOW</a>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="/api/placeholder/350/200" alt="Maldives">
+                        <div class="offer-tag">20% OFF</div>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Maldives</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9/5)</span>
+                        </div>
+                        <p>Relax in luxury overwater bungalows surrounded by crystal clear waters.</p>
+                        <div class="offer-price">
+                            <span class="old-price">$2,300</span>
+                            <span class="new-price">$1,840</span>
+                            <span class="duration">/ 5 nights</span>
+                        </div>
+                        <a href="#" class="book-now-btn">BOOK NOW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="section-title">
+                <h2>Explore Destinations</h2>
+                <p>Discover amazing places from A to Z</p>
+            </div>
+            <div class="alphabet-filter">
+                <ul id="alphabet-list">
+                    <li class="active" data-letter="all">All</li>
+                    <li data-letter="A">A</li>
+                    <li data-letter="B">B</li>
+                    <li data-letter="C">C</li>
+                    <li data-letter="D">D</li>
+                    <li data-letter="E">E</li>
+                    <li data-letter="F">F</li>
+                    <li data-letter="G">G</li>
+                    <li data-letter="H">H</li>
+                    <li data-letter="I">I</li>
+                    <li data-letter="J">J</li>
+                    <li data-letter="K">K</li>
+                    <li data-letter="L">L</li>
+                    <li data-letter="M">M</li>
+                    <li data-letter="N">N</li>
+                    <li data-letter="O">O</li>
+                    <li data-letter="P">P</li>
+                    <li data-letter="Q">Q</li>
+                    <li data-letter="R">R</li>
+                    <li data-letter="S">S</li>
+                    <li data-letter="T">T</li>
+                    <li data-letter="U">U</li>
+                    <li data-letter="V">V</li>
+                    <li data-letter="W">W</li>
+                    <li data-letter="X">X</li>
+                    <li data-letter="Y">Y</li>
+                    <li data-letter="Z">Z</li>
+                </ul>
+            </div>
+            <div class="destination-grid" id="destination-grid">
+                <!-- Destinations will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news">
+        <div class="container">
+            <div class="section-title">
+                <h2>Travel News & Tips</h2>
+                <p>Stay updated with the latest travel trends and expert advice</p>
+            </div>
+            <div class="news-container">
+                <div class="news-item">
+                    <div class="news-image">
+                        <img src="/api/placeholder/400/250" alt="Travel News">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-date">
+                            <span class="day">15</span>
+                            <span class="month">MAY</span>
+                        </div>
+                        <h3>Top 10 Hidden Gems in Europe</h3>
+                        <p>Discover lesser-known European destinations that offer authentic experiences away from the crowds...</p>
+                        <div class="news-meta">
+                            <span><i class="fas fa-user"></i> By Admin</span>
+                            <span><i class="fas fa-comments"></i> 24 Comments</span>
+                        </div>
+                        <a href="#" class="read-more-btn">READ MORE</a>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <div class="news-image">
+                        <img src="/api/placeholder/400/250" alt="Travel News">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-date">
+                            <span class="day">10</span>
+                            <span class="month">MAY</span>
+                        </div>
+                        <h3>Sustainable Travel: How to Reduce Your Carbon Footprint</h3>
+                        <p>Learn eco-friendly travel practices that help preserve the destinations you love for future generations...</p>
+                        <div class="news-meta">
+                            <span><i class="fas fa-user"></i> By Admin</span>
+                            <span><i class="fas fa-comments"></i> 18 Comments</span>
+                        </div>
+                        <a href="#" class="read-more-btn">READ MORE</a>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <div class="news-image">
+                        <img src="/api/placeholder/400/250" alt="Travel News">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-date">
+                            <span class="day">05</span>
+                            <span class="month">MAY</span>
+                        </div>
+                        <h3>Essential Travel Apps for 2025</h3>
+                        <p>Explore the latest mobile applications that make planning and enjoying your trips easier than ever...</p>
+                        <div class="news-meta">
+                            <span><i class="fas fa-user"></i> By Admin</span>
+                            <span><i class="fas fa-comments"></i> 32 Comments</span>
+                        </div>
+                        <a href="#" class="read-more-btn">READ MORE</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with our travel experts</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Our Address</h3>
+                            <p>123 Travel Street, Tourism City, TC 54321</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>+1 (555) 123-4567</p>
+                            <p>+1 (555) 987-6543</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p>info@travelix.com</p>
+                            <p>support@travelix.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Open Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                            <p>Saturday: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="send-btn">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map">
+        <div id="map">
+            <!-- Map will be loaded here by JavaScript -->
+        </div>
+        <div class="location-permission">
+            <button id="get-location"><i class="fas fa-map-marker-alt"></i> Share Your Location</button>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>TRAVELIX</span>
+                    </div>
+                    <p>Discover the world with Travelix. We provide the best travel experiences tailored to your preferences, ensuring memorable journeys around the globe.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about-us">About Us</a></li>
+                        <li><a href="#offers">Offers</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#news">News</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Popular Destinations</h3>
+                    <ul>
+                        <li><a href="#">Bali, Indonesia</a></li>
+                        <li><a href="#">Paris, France</a></li>
+                        <li><a href="#">Santorini, Greece</a></li>
+                        <li><a href="#">Tokyo, Japan</a></li>
+                        <li><a href="#">New York, USA</a></li>
+                        <li><a href="#">Venice, Italy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter to receive the latest travel deals and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Travelix. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+    <script src="index2.js"></script>
+</body>
+</html>
